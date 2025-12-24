@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    font-family: Inter, sans-serif;
+;
+}
+img{
+    width: 40px;
+}
+.purple-text{
+    color: #7829FD;
+    background-color: #EDE9FE;
+    font-size: 0.8rem;
+}
+.span-purple{
+        color: #7829FD;
+}
+.font-small{
+       font-size: 0.8rem;
+color: white; 
+}
+.purple-color{
+ background-image: linear-gradient(to right, #7829FD, #a74fff);
+}
+.green-text{
+      color: #009966;
+    background-color: #D0FAE5;
+    font-size: 0.8rem;
+}
+.cont-name i{
+font-size: 0.8rem;
+}
+.card-ico i{
+    position: absolute;
+    top: 7%;
+    left: 12%;
+    background-color: yellow;
+    border-radius: 50%;
+    padding: 0.3rem;
+    border: 3px solid white;
+}
+i{
+    transition: all 0.3s ease;
+      padding: 0.3rem;
+}
+i:hover{
+    background-color: #ccc;
+    padding: 0.3rem;
+    border-radius: 0.4rem;
+   
+}
+.card-text{
+    font-size: 0.8rem;
+}
+.add-contact{
+    transition: all 0.3s ease;
+}
+.add-contact:hover{
+    transform: translateY(-10%);
+    box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+}
+
+.modal-header,
+.modal-footer {
+  flex-shrink: 0;
+}
+
+
+.modal-body {
+  max-height: 70vh;           
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+
+.modal-body {
+  scrollbar-width: none;     
+  -ms-overflow-style: none;  
+}
+
+.modal-body::-webkit-scrollbar {
+  display: none;        
+}
